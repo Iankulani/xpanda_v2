@@ -334,30 +334,40 @@ bash
 pip install --force-reinstall -r requirements.txt
 4. Docker permission issues
 
-bash
+
 # Add user to docker group
+```bash
 sudo usermod -aG docker $USER
 newgrp docker
-5. Web dashboard not accessible
+```
+# 5. Web dashboard not accessible
 
-bash
+
 # Check firewall
+```bash
 sudo ufw allow 5000
+```
 # Or
+
 sudo iptables -A INPUT -p tcp --dport 5000 -j ACCEPT
 Getting Help
 bash
+
 # Check dependencies
+```bash
 python3 requirements-check.py
+```
 
 # View logs
+```bash
 tail -f ~/.xpanda/xpanda.log
-
+```
 # Run in debug mode
+```bash
 XPANDA_DEBUG=1 python3 xpanda_v2.py
+```
 
-
-# Star History
+# 🌠 Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Iankulani/xpanda_v2&type=Date)](https://star-history.com/#Iankulani/xpanda_v2&Date)
 
