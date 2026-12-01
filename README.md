@@ -16,7 +16,6 @@
 
 </div>
 
-
 Xpanda is a cyber security software developed by ACCURATE Cyber Defense, designed to serve as a comprehensive platform for cyber drills, cybersecurity simulations, and advanced adversarial training. In an era where cyber threats grow more sophisticated by the day, Xpanda provides organizations, military cyber units, and security professionals with a controlled environment to simulate realistic attack scenarios and test their defensive capabilities. The tool is built with a modular architecture that covers a wide range of advanced features, making it one of the most versatile cybersecurity simulation frameworks available today.
 
 One of Xpanda's most powerful and distinguishing capabilities is its multi-channel Command and Control (C2) functionality. The tool allows users to fire commands through a variety of popular communication and social media platforms, including Discord, Telegram, Slack, Google Chat, WhatsApp, and other social media channels. This feature is critical because real-world attackers frequently leverage legitimate collaboration and messaging platforms to maintain persistence, issue commands, and exfiltrate data, as this traffic often blends seamlessly with normal corporate communications. By replicating this behavior, Xpanda enables defenders to practice monitoring non-traditional communication channels for malicious activity and to detect anomalous traffic patterns on platforms that are typically whitelisted by corporate firewalls.
